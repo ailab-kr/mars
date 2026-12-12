@@ -64,4 +64,5 @@ CUDA_VISIBLE_DEVICES= python tests/run_cpu_tests.py --src-runs $MARS_RUNS   # CP
   F / F-vol은 P8 2단계 학습·평가가 끝난 뒤(현재 학습 중) 같은 조건을 확인하고 더한다.
 
 ## 기록
+경험치 종합: [docs/EXPERIENCE.md](docs/EXPERIENCE.md)(5070 Ti ×2 + 64GB 전 과정), 교훈 모음: [docs/LESSONS.md](docs/LESSONS.md).
 Training Ledger(비공개)가 원본: [docs/LEDGER.md](docs/LEDGER.md) — research 기록, X-0015, X-0016, C-0021, C-0022.
