@@ -1,5 +1,7 @@
 # Training Ledger 링크 (원본 기록 — 여기서 복제하지 않는다)
 
+> Note: the Training Ledger is a private repository; links below are for maintainers.
+
 비공개 저장소 `ailab-kr/training-ledger` (main):
 
 - 전 과정 연구 기록: [research/RTX 5070 Ti 2장 64GB 35B 자기학습 기록.md](https://github.com/ailab-kr/training-ledger/blob/main/research/RTX%205070%20Ti%202장%2064GB%2035B%20자기학습%20기록.md)

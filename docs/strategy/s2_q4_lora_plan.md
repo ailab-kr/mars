@@ -59,7 +59,7 @@ CPU 자체 시험 결과: `memwork/strategy/q4_selftest.json`.
 
 ## 6. 두 번째 경로: Unsloth 층 오프로드(block_swap) — 비교 계획
 - 현재 상태: **PC2에 Unsloth가 없음**. 예전 `~/dev/gptoss-train/.venv`는 사라졌고 `~/dev/unsloth_compiled_cache`(12-01)만 남음. 그래서 "#3378 포함 여부"는 지금 확인할 수 없고, 위 venv 설치 후 grep으로 확인.
-- 참고 레시피(27B dense, aimax-bim/train/unsloth27_sft.py): offload_layers="auto" + offload_embedding + "unsloth" checkpointing, 27B·길이 5120·r16에서 약 67초/단계, GPU 12.4 GB, RAM 16 GB. 함정: `SFTConfig(dataset_num_proc=1)`과 `UNSLOTH_DATASET_NUM_PROC=1`을 둘 다 설정, `--gc true`와 오프로드를 같이 쓰지 않기, GPU ≤15 GB.
+- 참고 레시피(27B dense, Unsloth SFT script from another project): offload_layers="auto" + offload_embedding + "unsloth" checkpointing, 27B·길이 5120·r16에서 약 67초/단계, GPU 12.4 GB, RAM 16 GB. 함정: `SFTConfig(dataset_num_proc=1)`과 `UNSLOTH_DATASET_NUM_PROC=1`을 둘 다 설정, `--gc true`와 오프로드를 같이 쓰지 않기, GPU ≤15 GB.
 - 비교 묶음 (같은 데이터 순서, 같은 lr 일정, 같은 LoRA 대상·r, 같은 20단계):
   - **(A) GPU 1장 + block_swap** (`q4_unsloth.py --one_gpu`): 나머지 한 장은 평가나 llama-server용으로 비워 둠.
   - **(B) GPU 2장 device_map 분할** (`q4_unsloth.py`, 필요할 때만 오프로드).

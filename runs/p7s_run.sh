@@ -1,7 +1,7 @@
 #!/bin/bash
 # P7s chain (12-12): after the overnight chain (R1_DONE) and the Basalt bench (BENCH_DONE or bench launcher gone) and idle GPUs:
 # train P7s (synthetic-only replay) -> confirm eval -> OOD drift -> compare vs P7. HOLD_P7S stops it before training.
-cd /mnt/c/Users/c/workspace/eag/realdoc && source ~/venv-train/bin/activate
+cd "${MARS_ROOT:?set MARS_ROOT}" && source "${MARS_VENV:-$HOME/venv-train}/bin/activate"
 export PYTHONPATH=~/pylib/tf527 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True PREFLIGHT_CAP_GIB=15.0 PREFLIGHT_KILL_MIB=15872
 Q=~/eag_runs/q4lora; D=$Q/p7s; L=$D/p7s.log; mkdir -p $D
 log(){ echo "$(date +%m-%d_%T) $*" | tee -a $L; }

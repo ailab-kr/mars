@@ -6,7 +6,7 @@
 {
   "version": 2,
   "models": [{
-    "model": "/home/ubuntu/basalt/models/qwen4/Qwen4-35B-A3B-NVFP4.basalt",
+    "model": "~/basalt/models/qwen4/Qwen4-35B-A3B-NVFP4.basalt",
     "alias": "qwen4-basalt",
     "gpu": "0",
     "kv": "int8",

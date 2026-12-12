@@ -3,9 +3,9 @@
 # Gates (in order): model pack downloaded + verified (size, sha256) -> EAG training chain done (R1_DONE)
 #   -> both GPUs < 1500 MiB and >= 20 GiB RAM available (give up after 3 h). ~/basalt/HOLD stops it at any gate/phase.
 # Then (hard limit 2.5 h): basalt-probe (report only) -> basalt serve :18080 + bench -> stop
-#   -> llama-server :18081 (AI MAX Qwen4 flags) + bench -> stop -> report.md -> ~/basalt/BENCH_DONE.
+#   -> llama-server :18081 (service Qwen4 flags) + bench -> stop -> report.md -> ~/basalt/BENCH_DONE.
 # Watchdog: kills the bench servers if any GPU > 15872 MiB used or MemAvailable < 4 GiB. Servers are always cleaned up.
-# Never touches AI MAX services, the training chain, or GPU 1 (CUDA_VISIBLE_DEVICES=0 for everything it starts).
+# Never touches running services, the training chain, or GPU 1 (CUDA_VISIBLE_DEVICES=0 for everything it starts).
 set -u
 export PATH=/usr/lib/wsl/lib:/usr/local/cuda/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
@@ -236,12 +236,12 @@ EL=$(grep -o 'engine log: [^ ]*' "$OUT/basalt_server.log" | head -1 | cut -d' ' 
 phase basalt_stop
 kill_group basalt; wait_gpu0_free; stop_if_deadline
 
-# ---------------------------------------------------------------- phase C: llama.cpp baseline (AI MAX Qwen4 flags) + bench
+# ---------------------------------------------------------------- phase C: llama.cpp baseline (service Qwen4 flags) + bench
 if [ -f "$GGUF" ] && [ -x "$LDIR/llama-server" ]; then
   phase llama_load
   held
   rm -f "$OUT/WATCHDOG_KILL.prev"; [ -f "$OUT/WATCHDOG_KILL" ] && mv "$OUT/WATCHDOG_KILL" "$OUT/WATCHDOG_KILL.basalt"
-  # AI MAX / PC2 Qwen4 setup: b12973, -ngl 99 --n-cpu-moe 24, -fa on, q8_0 KV, --jinja, cores 10-23 with -t 12.
+  # Service Qwen4 setup: b12973, -ngl 99 --n-cpu-moe 24, -fa on, q8_0 KV, --jinja, cores 10-23 with -t 12.
   # Bench changes: ctx 32768 shared by 4 slots (-np 4 -kvu) to match Basalt's 32K + 4 slots; thinking off server-side.
   start_group llama "$OUT/llama_server.log" env CUDA_VISIBLE_DEVICES=0 LD_LIBRARY_PATH="$LDIR:$LCUDART" \
     taskset -c 10-23 "$LDIR/llama-server" -m "$GGUF" -ngl 99 --n-cpu-moe 24 -c 32768 -np 4 -kvu -fa on \
