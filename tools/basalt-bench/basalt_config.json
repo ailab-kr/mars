@@ -1,0 +1,24 @@
+// Basalt v0.7.3 feasibility bench on PC2 (WSL, ~50 GB RAM): Qwen4-35B-A3B NVFP4 pack on GPU 0 only (RTX 5070 Ti 16 GB).
+// kv int8 (the model guide's recommendation), 32K context, 4 slots from the KV pool (vLLM max_num_seqs).
+// Host RAM: ram-reserve 6 GiB guard, checkpoint pool 1 GiB (default 4 GiB), no conversation cache (default 0),
+// n-gram table read from the file (ple-io direct, takes no RAM of its own). vram-reserve 1 GiB keeps GPU0 well under
+// the 15872 MiB BSOD cap that bench_run.sh's watchdog enforces.
+{
+  "version": 2,
+  "models": [{
+    "model": "/home/ubuntu/basalt/models/qwen4/Qwen4-35B-A3B-NVFP4.basalt",
+    "alias": "qwen4-basalt",
+    "gpu": "0",
+    "kv": "int8",
+    "max-context": 32768,
+    "max-running": 4
+  }],
+  "engine": {
+    "ram-reserve-mib": 6144,
+    "checkpoint-pool-mib": 1024,
+    "vram-reserve-mib": 1024,
+    "ple-io": "direct",
+    "conversation-cache-mib": 0
+  },
+  "server": { "host": "127.0.0.1", "port": 18080, "totals-file": "off" }
+}
