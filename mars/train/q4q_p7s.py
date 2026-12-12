@@ -8,7 +8,8 @@ Same steps (3,734), flags, seed. The anchor-KL pool (general_texts_gt400.parquet
 Never reads memwork/test, memwork/grade, sealed/."""
 import argparse, json, os, random, sys
 
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__)))); import _paths  # MARS bootstrap: code dirs on sys.path + MARS_* paths (mars/_paths.py)
+HERE = _paths.ROOT
 import q4q_p7 as P7
 import q4q_p6 as P6M
 import mem_cdist as MC
