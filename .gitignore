@@ -1,0 +1,42 @@
+# --- sealed / evaluation data: NEVER in git (also outside MARS_ROOT; listed here in case a copy lands in the repo)
+sealed/
+**/sealed/
+memwork/test/
+memwork/grade/
+**/memwork/test/
+**/memwork/grade/
+# question sets / gold answers / generated training data (rebuilt by code; sha256 in data/EXCLUDED_SHA256.json)
+data/synth/questions/
+data/synth/questions_gemini/
+data/synth/train/
+data/synth/train_div/
+data/synth/chunks/
+data/synth/rejected/
+data/memwork/
+data/corpus/
+memwork/
+# run outputs, adapters, checkpoints, caches
+runs/*/
+!runs/*.sh
+*.safetensors
+*.bin
+*.pt
+*.gguf
+*.parquet
+adapter_config.json
+lora/
+lora_ep*/
+eag_runs/
+*.jsonl
+!data/synth/**/*.jsonl
+*.log
+*.out
+__pycache__/
+*.pyc
+.venv/
+venv*/
+# local secrets / editor
+.env
+*.key
+.idea/
+.vscode/

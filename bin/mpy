@@ -1,0 +1,10 @@
+#!/bin/bash
+# mpy <script.py> [args]  ->  python -u <repo>/mars/{train,data,eval,retrieval}/<script.py> [args]
+# (the chain templates call scripts by their historical flat names)
+s=${1:?usage: mpy <script.py> [args]}; shift
+d=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+py=${MARS_PYTHON:-$(command -v python || command -v python3)}
+for sub in train data eval retrieval; do
+  if [ -f "$d/mars/$sub/$s" ]; then exec "$py" -u "$d/mars/$sub/$s" "$@"; fi
+done
+echo "mpy: $s not found under $d/mars/{train,data,eval,retrieval}" >&2; exit 2

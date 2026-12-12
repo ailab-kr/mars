@@ -1,0 +1,2402 @@
+[
+ {
+  "file": "s000_0.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s000_1.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s000_2.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s000_3.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s000_4.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s000_5.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s000_6.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s000_7.md",
+  "domain_id": 0,
+  "domain": "종합병원 내과 병동",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s001_0.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s001_1.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s001_2.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s001_3.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s001_4.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s001_5.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s001_6.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,000~1,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s001_7.md",
+  "domain_id": 1,
+  "domain": "선박 수리 조선소",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s002_0.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,500~1,900자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s002_1.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s002_2.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s002_3.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s002_4.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s002_5.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s002_6.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,000~1,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s002_7.md",
+  "domain_id": 2,
+  "domain": "초등학교",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s003_0.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s003_1.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s003_2.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s003_3.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s003_4.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s003_5.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s003_6.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,300~1,700자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s003_7.md",
+  "domain_id": 3,
+  "domain": "사과 농가 협동조합",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s004_0.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,000~1,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s004_1.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s004_2.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s004_3.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s004_4.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s004_5.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s004_6.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s004_7.md",
+  "domain_id": 4,
+  "domain": "시 상수도 사업소",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s005_0.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,000~1,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s005_1.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,500~1,900자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s005_2.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s005_3.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s005_4.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s005_5.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s005_6.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s005_7.md",
+  "domain_id": 5,
+  "domain": "게임 개발 스튜디오",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s006_0.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s006_1.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s006_2.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s006_3.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,000~1,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s006_4.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s006_5.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s006_6.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s006_7.md",
+  "domain_id": 6,
+  "domain": "법률사무소",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s007_0.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s007_1.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s007_2.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s007_3.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s007_4.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s007_5.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s007_6.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s007_7.md",
+  "domain_id": 7,
+  "domain": "베이커리 체인",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s008_0.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s008_1.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,000~1,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s008_2.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s008_3.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "900~1,200자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s008_4.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s008_5.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s008_6.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s008_7.md",
+  "domain_id": 8,
+  "domain": "대학 물리학 실험실",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s009_0.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "900~1,200자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s009_1.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s009_2.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s009_3.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s009_4.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s009_5.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s009_6.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s009_7.md",
+  "domain_id": 9,
+  "domain": "아파트 건설 현장",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s010_0.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s010_1.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s010_2.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s010_3.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s010_4.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s010_5.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s010_6.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s010_7.md",
+  "domain_id": 10,
+  "domain": "신용협동조합",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,500~1,900자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s011_0.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s011_1.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s011_2.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s011_3.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s011_4.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s011_5.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "900~1,200자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s011_6.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s011_7.md",
+  "domain_id": 11,
+  "domain": "아마추어 축구 리그",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s012_0.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s012_1.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s012_2.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s012_3.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s012_4.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "900~1,200자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s012_5.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s012_6.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s012_7.md",
+  "domain_id": 12,
+  "domain": "지역 향토 박물관",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s013_0.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s013_1.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,000~1,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s013_2.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s013_3.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s013_4.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s013_5.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s013_6.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "900~1,200자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s013_7.md",
+  "domain_id": 13,
+  "domain": "택배 영업소",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s014_0.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s014_1.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "claude"
+ },
+ {
+  "file": "s014_2.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "claude"
+ },
+ {
+  "file": "s014_3.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,000~1,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "claude"
+ },
+ {
+  "file": "s014_4.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "claude"
+ },
+ {
+  "file": "s014_5.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "claude"
+ },
+ {
+  "file": "s014_6.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "claude"
+ },
+ {
+  "file": "s014_7.md",
+  "domain_id": 14,
+  "domain": "태양광 발전소 운영사",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "claude"
+ },
+ {
+  "file": "s015_0.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s015_1.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s015_2.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s015_3.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s015_4.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,000~1,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s015_5.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s015_6.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s015_7.md",
+  "domain_id": 15,
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s016_0.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s016_1.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s016_2.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s016_3.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,000~1,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s016_4.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s016_5.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s016_6.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s016_7.md",
+  "domain_id": 16,
+  "domain": "헌책방",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s017_0.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s017_1.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s017_2.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s017_3.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s017_4.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s017_5.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s017_6.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s017_7.md",
+  "domain_id": 17,
+  "domain": "출판사",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s018_0.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s018_1.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s018_2.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s018_3.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,500~1,900자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s018_4.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s018_5.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,000~1,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s018_6.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s018_7.md",
+  "domain_id": 18,
+  "domain": "여행사",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s019_0.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s019_1.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,500~1,900자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s019_2.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s019_3.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s019_4.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s019_5.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s019_6.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s019_7.md",
+  "domain_id": 19,
+  "domain": "영화 촬영팀",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s020_0.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s020_1.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,500~1,900자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s020_2.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s020_3.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s020_4.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s020_5.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s020_6.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s020_7.md",
+  "domain_id": 20,
+  "domain": "소방서 안전센터",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s021_0.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s021_1.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s021_2.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "900~1,200자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s021_3.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,300~1,700자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s021_4.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s021_5.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s021_6.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s021_7.md",
+  "domain_id": 21,
+  "domain": "수제 맥주 양조장",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s022_0.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s022_1.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s022_2.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s022_3.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s022_4.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s022_5.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s022_6.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s022_7.md",
+  "domain_id": 22,
+  "domain": "위성 지상국",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s023_0.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s023_1.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s023_2.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s023_3.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s023_4.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s023_5.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s023_6.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s023_7.md",
+  "domain_id": 23,
+  "domain": "공공 도서관",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "900~1,200자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s024_0.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s024_1.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s024_2.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s024_3.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s024_4.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s024_5.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s024_6.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s024_7.md",
+  "domain_id": 24,
+  "domain": "동물병원",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s025_0.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s025_1.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,500~1,900자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s025_2.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s025_3.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s025_4.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s025_5.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s025_6.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s025_7.md",
+  "domain_id": 25,
+  "domain": "지하철 차량 정비팀",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s026_0.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s026_1.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s026_2.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s026_3.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s026_4.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "900~1,200자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s026_5.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s026_6.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s026_7.md",
+  "domain_id": 26,
+  "domain": "예식장",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s027_0.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s027_1.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s027_2.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,500~1,900자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s027_3.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "faq",
+  "kind_ko": "FAQ",
+  "length": "1,900~2,300자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s027_4.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,300~1,700자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s027_5.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s027_6.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s027_7.md",
+  "domain_id": 27,
+  "domain": "어항 수산물 위판장",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s028_0.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "worklog",
+  "kind_ko": "업무 일지",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s028_1.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s028_2.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s028_3.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s028_4.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,000~1,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s028_5.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "spec",
+  "kind_ko": "가격표·사양표",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s028_6.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "minutes",
+  "kind_ko": "회의록",
+  "length": "900~1,200자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s028_7.md",
+  "domain_id": 28,
+  "domain": "데이터센터",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "1,900~2,300자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s029_0.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "manual",
+  "kind_ko": "운영 매뉴얼",
+  "length": "1,500~1,900자",
+  "layout": "소제목(##) 2개 + 문단",
+  "author": "codex"
+ },
+ {
+  "file": "s029_1.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "onboarding",
+  "kind_ko": "신규자 안내서",
+  "length": "1,900~2,300자",
+  "layout": "문답 또는 발신·수신 형식에 맞춘 자유 구성",
+  "author": "codex"
+ },
+ {
+  "file": "s029_2.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "policy",
+  "kind_ko": "규정·정책 문서",
+  "length": "1,300~1,700자",
+  "layout": "소제목 없이 거의 평문(문단 위주)",
+  "author": "codex"
+ },
+ {
+  "file": "s029_3.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "retro",
+  "kind_ko": "회고·리뷰",
+  "length": "1,000~1,300자",
+  "layout": "소제목(##) 4개, 일부는 번호 목록",
+  "author": "codex"
+ },
+ {
+  "file": "s029_4.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "plan",
+  "kind_ko": "계획·로드맵",
+  "length": "900~1,200자",
+  "layout": "소제목(##) 3개 + 글머리표 혼합",
+  "author": "codex"
+ },
+ {
+  "file": "s029_5.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "email",
+  "kind_ko": "이메일 스레드",
+  "length": "900~1,200자",
+  "layout": "소제목 없이 날짜·시각별 짧은 항목 나열",
+  "author": "codex"
+ },
+ {
+  "file": "s029_6.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "contract",
+  "kind_ko": "계약 요약",
+  "length": "1,300~1,700자",
+  "layout": "소제목(##) 2~3개 + 표 1개",
+  "author": "codex"
+ },
+ {
+  "file": "s029_7.md",
+  "domain_id": 29,
+  "domain": "농촌 마을회",
+  "kind": "incident",
+  "kind_ko": "사고·장애 보고서",
+  "length": "1,900~2,300자",
+  "layout": "마크다운 표 1개 + 설명 문단",
+  "author": "codex"
+ }
+]

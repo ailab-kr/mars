@@ -1,0 +1,1202 @@
+{
+ "s000_0.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s000_1.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s000_2.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s000_3.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s000_4.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s000_5.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s000_6.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s000_7.md": {
+  "domain": "종합병원 내과 병동",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s001_0.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s001_1.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s001_2.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s001_3.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s001_4.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s001_5.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s001_6.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s001_7.md": {
+  "domain": "선박 수리 조선소",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s002_0.md": {
+  "domain": "초등학교",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s002_1.md": {
+  "domain": "초등학교",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s002_2.md": {
+  "domain": "초등학교",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s002_3.md": {
+  "domain": "초등학교",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s002_4.md": {
+  "domain": "초등학교",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s002_5.md": {
+  "domain": "초등학교",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s002_6.md": {
+  "domain": "초등학교",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s002_7.md": {
+  "domain": "초등학교",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s003_0.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s003_1.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s003_2.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s003_3.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s003_4.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s003_5.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s003_6.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s003_7.md": {
+  "domain": "사과 농가 협동조합",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s004_0.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s004_1.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s004_2.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s004_3.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s004_4.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s004_5.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s004_6.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s004_7.md": {
+  "domain": "시 상수도 사업소",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s005_0.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s005_1.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s005_2.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s005_3.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s005_4.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s005_5.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s005_6.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s005_7.md": {
+  "domain": "게임 개발 스튜디오",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s006_0.md": {
+  "domain": "법률사무소",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s006_1.md": {
+  "domain": "법률사무소",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s006_2.md": {
+  "domain": "법률사무소",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s006_3.md": {
+  "domain": "법률사무소",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s006_4.md": {
+  "domain": "법률사무소",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s006_5.md": {
+  "domain": "법률사무소",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s006_6.md": {
+  "domain": "법률사무소",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s006_7.md": {
+  "domain": "법률사무소",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s007_0.md": {
+  "domain": "베이커리 체인",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s007_1.md": {
+  "domain": "베이커리 체인",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s007_2.md": {
+  "domain": "베이커리 체인",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s007_3.md": {
+  "domain": "베이커리 체인",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s007_4.md": {
+  "domain": "베이커리 체인",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s007_5.md": {
+  "domain": "베이커리 체인",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s007_6.md": {
+  "domain": "베이커리 체인",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s007_7.md": {
+  "domain": "베이커리 체인",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s008_0.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s008_1.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s008_2.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s008_3.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s008_4.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s008_5.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s008_6.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s008_7.md": {
+  "domain": "대학 물리학 실험실",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s009_0.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s009_1.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s009_2.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s009_3.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s009_4.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s009_5.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s009_6.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s009_7.md": {
+  "domain": "아파트 건설 현장",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s010_0.md": {
+  "domain": "신용협동조합",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s010_1.md": {
+  "domain": "신용협동조합",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s010_2.md": {
+  "domain": "신용협동조합",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s010_3.md": {
+  "domain": "신용협동조합",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s010_4.md": {
+  "domain": "신용협동조합",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s010_5.md": {
+  "domain": "신용협동조합",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s010_6.md": {
+  "domain": "신용협동조합",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s010_7.md": {
+  "domain": "신용협동조합",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s011_0.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s011_1.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s011_2.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s011_3.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s011_4.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s011_5.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s011_6.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s011_7.md": {
+  "domain": "아마추어 축구 리그",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s012_0.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s012_1.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s012_2.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s012_3.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s012_4.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s012_5.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s012_6.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "incident",
+  "author": "claude"
+ },
+ "s012_7.md": {
+  "domain": "지역 향토 박물관",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s013_0.md": {
+  "domain": "택배 영업소",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s013_1.md": {
+  "domain": "택배 영업소",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s013_2.md": {
+  "domain": "택배 영업소",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s013_3.md": {
+  "domain": "택배 영업소",
+  "kind": "retro",
+  "author": "claude"
+ },
+ "s013_4.md": {
+  "domain": "택배 영업소",
+  "kind": "plan",
+  "author": "claude"
+ },
+ "s013_5.md": {
+  "domain": "택배 영업소",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s013_6.md": {
+  "domain": "택배 영업소",
+  "kind": "policy",
+  "author": "claude"
+ },
+ "s013_7.md": {
+  "domain": "택배 영업소",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s014_0.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "spec",
+  "author": "claude"
+ },
+ "s014_1.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "minutes",
+  "author": "claude"
+ },
+ "s014_2.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "worklog",
+  "author": "claude"
+ },
+ "s014_3.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "contract",
+  "author": "claude"
+ },
+ "s014_4.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "manual",
+  "author": "claude"
+ },
+ "s014_5.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "email",
+  "author": "claude"
+ },
+ "s014_6.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "onboarding",
+  "author": "claude"
+ },
+ "s014_7.md": {
+  "domain": "태양광 발전소 운영사",
+  "kind": "faq",
+  "author": "claude"
+ },
+ "s015_0.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s015_1.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s015_2.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s015_3.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s015_4.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s015_5.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s015_6.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s015_7.md": {
+  "domain": "통신사 고객센터(콜센터)",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s016_0.md": {
+  "domain": "헌책방",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s016_1.md": {
+  "domain": "헌책방",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s016_2.md": {
+  "domain": "헌책방",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s016_3.md": {
+  "domain": "헌책방",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s016_4.md": {
+  "domain": "헌책방",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s016_5.md": {
+  "domain": "헌책방",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s016_6.md": {
+  "domain": "헌책방",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s016_7.md": {
+  "domain": "헌책방",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s017_0.md": {
+  "domain": "출판사",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s017_1.md": {
+  "domain": "출판사",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s017_2.md": {
+  "domain": "출판사",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s017_3.md": {
+  "domain": "출판사",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s017_4.md": {
+  "domain": "출판사",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s017_5.md": {
+  "domain": "출판사",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s017_6.md": {
+  "domain": "출판사",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s017_7.md": {
+  "domain": "출판사",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s018_0.md": {
+  "domain": "여행사",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s018_1.md": {
+  "domain": "여행사",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s018_2.md": {
+  "domain": "여행사",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s018_3.md": {
+  "domain": "여행사",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s018_4.md": {
+  "domain": "여행사",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s018_5.md": {
+  "domain": "여행사",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s018_6.md": {
+  "domain": "여행사",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s018_7.md": {
+  "domain": "여행사",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s019_0.md": {
+  "domain": "영화 촬영팀",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s019_1.md": {
+  "domain": "영화 촬영팀",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s019_2.md": {
+  "domain": "영화 촬영팀",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s019_3.md": {
+  "domain": "영화 촬영팀",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s019_4.md": {
+  "domain": "영화 촬영팀",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s019_5.md": {
+  "domain": "영화 촬영팀",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s019_6.md": {
+  "domain": "영화 촬영팀",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s019_7.md": {
+  "domain": "영화 촬영팀",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s020_0.md": {
+  "domain": "소방서 안전센터",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s020_1.md": {
+  "domain": "소방서 안전센터",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s020_2.md": {
+  "domain": "소방서 안전센터",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s020_3.md": {
+  "domain": "소방서 안전센터",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s020_4.md": {
+  "domain": "소방서 안전센터",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s020_5.md": {
+  "domain": "소방서 안전센터",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s020_6.md": {
+  "domain": "소방서 안전센터",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s020_7.md": {
+  "domain": "소방서 안전센터",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s021_0.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s021_1.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s021_2.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s021_3.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s021_4.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s021_5.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s021_6.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s021_7.md": {
+  "domain": "수제 맥주 양조장",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s022_0.md": {
+  "domain": "위성 지상국",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s022_1.md": {
+  "domain": "위성 지상국",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s022_2.md": {
+  "domain": "위성 지상국",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s022_3.md": {
+  "domain": "위성 지상국",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s022_4.md": {
+  "domain": "위성 지상국",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s022_5.md": {
+  "domain": "위성 지상국",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s022_6.md": {
+  "domain": "위성 지상국",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s022_7.md": {
+  "domain": "위성 지상국",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s023_0.md": {
+  "domain": "공공 도서관",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s023_1.md": {
+  "domain": "공공 도서관",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s023_2.md": {
+  "domain": "공공 도서관",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s023_3.md": {
+  "domain": "공공 도서관",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s023_4.md": {
+  "domain": "공공 도서관",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s023_5.md": {
+  "domain": "공공 도서관",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s023_6.md": {
+  "domain": "공공 도서관",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s023_7.md": {
+  "domain": "공공 도서관",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s024_0.md": {
+  "domain": "동물병원",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s024_1.md": {
+  "domain": "동물병원",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s024_2.md": {
+  "domain": "동물병원",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s024_3.md": {
+  "domain": "동물병원",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s024_4.md": {
+  "domain": "동물병원",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s024_5.md": {
+  "domain": "동물병원",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s024_6.md": {
+  "domain": "동물병원",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s024_7.md": {
+  "domain": "동물병원",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s025_0.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s025_1.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s025_2.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s025_3.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s025_4.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s025_5.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s025_6.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s025_7.md": {
+  "domain": "지하철 차량 정비팀",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s026_0.md": {
+  "domain": "예식장",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s026_1.md": {
+  "domain": "예식장",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s026_2.md": {
+  "domain": "예식장",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s026_3.md": {
+  "domain": "예식장",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s026_4.md": {
+  "domain": "예식장",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s026_5.md": {
+  "domain": "예식장",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s026_6.md": {
+  "domain": "예식장",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s026_7.md": {
+  "domain": "예식장",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s027_0.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s027_1.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s027_2.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s027_3.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "faq",
+  "author": "codex"
+ },
+ "s027_4.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s027_5.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s027_6.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s027_7.md": {
+  "domain": "어항 수산물 위판장",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s028_0.md": {
+  "domain": "데이터센터",
+  "kind": "worklog",
+  "author": "codex"
+ },
+ "s028_1.md": {
+  "domain": "데이터센터",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s028_2.md": {
+  "domain": "데이터센터",
+  "kind": "incident",
+  "author": "codex"
+ },
+ "s028_3.md": {
+  "domain": "데이터센터",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s028_4.md": {
+  "domain": "데이터센터",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s028_5.md": {
+  "domain": "데이터센터",
+  "kind": "spec",
+  "author": "codex"
+ },
+ "s028_6.md": {
+  "domain": "데이터센터",
+  "kind": "minutes",
+  "author": "codex"
+ },
+ "s028_7.md": {
+  "domain": "데이터센터",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s029_0.md": {
+  "domain": "농촌 마을회",
+  "kind": "manual",
+  "author": "codex"
+ },
+ "s029_1.md": {
+  "domain": "농촌 마을회",
+  "kind": "onboarding",
+  "author": "codex"
+ },
+ "s029_2.md": {
+  "domain": "농촌 마을회",
+  "kind": "policy",
+  "author": "codex"
+ },
+ "s029_3.md": {
+  "domain": "농촌 마을회",
+  "kind": "retro",
+  "author": "codex"
+ },
+ "s029_4.md": {
+  "domain": "농촌 마을회",
+  "kind": "plan",
+  "author": "codex"
+ },
+ "s029_5.md": {
+  "domain": "농촌 마을회",
+  "kind": "email",
+  "author": "codex"
+ },
+ "s029_6.md": {
+  "domain": "농촌 마을회",
+  "kind": "contract",
+  "author": "codex"
+ },
+ "s029_7.md": {
+  "domain": "농촌 마을회",
+  "kind": "incident",
+  "author": "codex"
+ }
+}

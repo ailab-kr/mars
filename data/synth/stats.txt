@@ -1,0 +1,27 @@
+documents: 240
+characters per document (no whitespace): min 903, median 1350, max 2159
+  claude: n 120, min 917, median 1353, max 2080
+  codex: n 120, min 903, median 1341, max 2159
+documents per kind (claude / codex / total):
+  contract     10  10  20
+  email        11   9  20
+  faq          10   9  19
+  incident      9  11  20
+  manual        9  11  20
+  minutes      10  10  20
+  onboarding   11  10  21
+  plan          9  11  20
+  policy       10  10  20
+  retro        10  10  20
+  spec         11   9  20
+  worklog      10  10  20
+documents per author: claude 120, codex 120
+questions per type (claude / codex / total):
+  exact      240  240  480
+  keyword    120  120  240
+  vague      240  240  480
+  para       120  120  240
+  why        120  120  240
+  cross       60   60  120
+  overview    30   30   60
+questions per author: claude 930, codex 930, total 1860
