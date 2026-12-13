@@ -1,155 +1,177 @@
 <div align="center">
 
-# MARS
+# Scanning
 
-### Memory-Augmented Reasoning & Search
+### 언어 모델에게 정보의 *내용*이 아니라 *위치*를 가르칩니다.
 
-**조직의 문서를 스스로 공부한 로컬 LLM이 더 잘 찾고, 근거가 충분한지 판단하고, 출처와 함께 답합니다.**
+**Scan → Map → Fetch** — 로컬 모델이 내 문서·기록·회사 자료를 계속 훑으며
+무엇이 어디 있는지 스스로 지도를 정리하고, 질문을 받으면 원문을 찾아와 답합니다.
 
-[English](README.md) · [현재 상태](docs/STATUS.md) · [결과](docs/RESULTS.md) · [경험 기록](docs/EXPERIENCE.md) · [교훈](docs/LESSONS.md)
+[English](README.md) · [현재 상태](docs/STATUS.md) · [결과](docs/RESULTS.md) · [사전 등록](docs/PREREGISTRATIONS.md) · [교훈](docs/LESSONS.md) · [추론 엔진: Hexa](https://github.com/ailab-kr/hexa)
 
-![status](https://img.shields.io/badge/status-paused%20(2026--12--12)-orange)
+![stage](https://img.shields.io/badge/stage-research%20preview-8A2BE2)
 ![model](https://img.shields.io/badge/base-Qwen4--35B--A3B-blue)
-![hardware](https://img.shields.io/badge/hardware-2×%20RTX%205070%20Ti%2016GB-76B900)
+![hardware](https://img.shields.io/badge/runs%20on-2×%2016GB%20consumer%20GPUs-76B900)
 ![license](https://img.shields.io/badge/license-Apache--2.0-lightgrey)
 
 </div>
 
 ---
 
-## 왜 MARS인가
+## 한 문단 요약
 
-실무에서는 검색 증강 생성(RAG)을 피할 수 없습니다. 값은 바뀌고, 문서는 개정되고, 답에는 근거가 필요하기 때문입니다.
-하지만 일반적인 RAG는 자기가 일하는 조직을 모릅니다. 내부 용어도, 어떤 정보가 어디에 있는지도, 언제 충분히 찾았는지도 모릅니다.
+일 잘하는 동료는 모든 문서의 숫자를 외우지 않습니다. 답이 **어느 문서, 어느 부분, 어느 팀, 어느 버전**에 있는지 알고 가서 확인합니다.
+*Scanning*은 읽기 교육의 scanning(필요한 정보가 어디 있는지 찾으며 훑어 읽기)에서 이름을 딴 **모델 학습 방법론**으로,
+언어 모델에게 같은 습관을 가르칩니다. 모델은 계속 바뀌는 자료를 꾸준히 훑고, **스스로 정리한, 사람이 열어 볼 수 있는 위치 지도**를
+유지하며, 질문을 받으면 그 지도로 원문을 찾아와 출처와 함께 답합니다. 자료에 답이 없으면 없다고 분명히 말합니다.
 
-MARS는 **"고급 RAG + α"** 를 연구합니다. 모델이 먼저 조직 문서를 스스로 만든 문제와 검증으로 공부하고(QLoRA),
-그렇게 얻은 지식을 검색을 **대신하는 데가 아니라 돕는 데** 씁니다.
+## RAG, 긴 문맥, 미세조정과 무엇이 다른가
 
-| 구성 요소 | 공부한 모델이 하는 일 |
-|---|---|
-| **α1 조직 지도** | 어떤 정보가 어느 문서에 있는지, 내부 용어, 구조를 압니다 |
-| **α2 기억 기반 검색어** | 모호한 질문을 조직의 용어로 바꿉니다 |
-| **α3 초안 + 검증** | 기억으로 초안을 쓰고 검색한 원문으로 확인합니다(항상 원문 우선) |
-| **α4 근거 선택** | 검색 결과 중 실제로 답을 뒷받침하는 문단을 고릅니다 |
-| **α5 멈춤과 확신도** | 답할지, 더 찾을지, 문서에 없다고 할지, 얼마나 확실한지 판단합니다 |
+| 방식 | 모델이 아는 것 | 약점 |
+|---|---|---|
+| 일반 RAG | 조직에 대해 아무것도 모름. 눈 감고 검색 | 모호한 질문은 빗나감. 내부 명칭·용어를 모름. "근거가 충분한지" 감각이 없음 |
+| 긴 문맥 | 이번에 창에 넣은 것만 | 질문마다 비용이 듦. 수년 치 기록으로 확장 불가 |
+| 사실 값 미세조정 | 학습 시점에 고정된 값 | 값이 낡음. 회상이 불안정. 자신 있게 지어냄 |
+| **Scanning** | **무엇이 어디 있는지** — 문서, 부분, 담당, 기준 시점, 내부 용어 | 지도를 최신으로 유지해야 함 — 바로 이것이 방법론의 핵심 |
+
+위치는 값보다 훨씬 덜 바뀌고, 확인이 쉽고(문서를 열어 보면 됨), 틀려도 다시 찾으면 됩니다. 반면 틀린 값은 조용히 틀립니다.
+**진실의 원본은 언제나 모델 밖, 원문에 있습니다.**
+
+## 작동 방식
 
 ```mermaid
 flowchart LR
-    D[조직 문서] --> S[자기학습<br/>생성 · 검증 · QLoRA]
-    S --> M[(공부한 모델<br/>지도 · 용어)]
-    Q[질문] --> M
-    M -->|더 나은 검색어| R[검색기<br/>BM25 / dense]
-    R --> E[근거]
-    E --> J{판단<br/>충분한가?}
-    J -->|더 찾기| M
-    J -->|없음| N[“문서에 없습니다”]
-    J -->|답하기| A[답 + 출처]
+    subgraph Scan["① Scan — 상시"]
+      S1[새로 생기거나 바뀌거나<br/>사라진 문서·기록]
+    end
+    subgraph Map["② Map — 스스로 정리"]
+      M1[(위치 지도<br/>문서 · 부분 · 담당 · 기준 시점 · 별칭)]
+      M2[모델이 지도를 공부<br/>한가할 때 짧게 갱신]
+    end
+    subgraph Fetch["③ Fetch — 질문 시"]
+      F1[질문] --> F2[모델: 어디를 봐야 하지?]
+      F2 --> F3[원문 단락 가져오기]
+      F3 --> F4{근거 충분?}
+      F4 -->|예| F5[답 + 출처]
+      F4 -->|아니오| F2
+      F4 -->|자료에 없음| F6["없다고 답함"]
+    end
+    S1 --> M1 --> M2 --> F2
 ```
 
-## 지금까지 알게 된 것
-
-모든 수치는 **가상 조직 30곳**(합성 한국어 문서 240개, 15곳 학습, 15곳 대조) 기준입니다.
-채점은 사람 라벨 420개와 92.9% 일치하는 자동 채점기(v2.2)로 했습니다. 판정 기준은 결과를 보기 전에 정했고, 신뢰구간은 조직 쌍 단위로 계산했습니다.
-
-| 발견 | 근거 | 확실도 |
+| 단계 | 하는 일 | 결과물 |
 |---|---|---|
-| 자기학습으로 **사실이 모델에 들어갑니다** | 학습한 조직의 문서 없이 답하기 정확도 4.1% → **17.7%**, 대조 조직은 그대로(3.8 → 3.5%) | 확정 |
-| **자료의 양과 범위가 효과가 있습니다** | P7(19,912문항, 3에폭)이 이전 최고 대비 **+5.4p [2.3, 8.5]**, 사전 기준 통과 | 확정 |
-| **3에폭까지 포화되지 않고**, 일반 능력 이탈은 마지막 에폭에 몰립니다 | 7.4 → 13.8 → 17.7%, 이탈은 3에폭째에 집중(누적 +1.1%) | 확정 |
-| **같은 학습량에서 문제 형식만 바꾸는 것은 효과가 없습니다** | 독립 비교 4번(바꿔 말하기, 설명·연결, 둘 다 등) 모두 0 이하 | 확정 |
-| **"왜"에 대한 이해는 거의 늘지 않습니다** | 이유를 묻는 질문 +0.7p | 확정 |
-| 스스로 만든 문항은 **값은 맞지만 이유는 자주 지어냅니다** | 260문항 감사: 값 오류 0, 이유의 엄격 정확도 32–70% | 표본 감사 |
+| **Scan** | 문서·메모·기록·시스템의 추가, 수정, 삭제를 감지하고 바뀐 부분만 처리 | 변경 목록 |
+| **Map** | 모델이 위치 지도를 쓰고 유지: 문서가 다루는 내용, 문서 안 위치, 담당, 기준 시점, 사람들이 부르는 이름. 지도는 사람이 읽고 고칠 수 있는 결과물 | 버전 관리되는 지도 + 이를 공부한 가벼운 어댑터 |
+| **Fetch** | 질문을 "어디를 볼지"로 바꾸고, 원문을 가져와 충분한지 확인한 뒤 출처와 함께 답하거나, 답을 보류 | 근거 있는 답 |
 
-**정직한 한계:** 문서 없이 답하는 절대 정확도는 아직 낮습니다(17.7%). 바로 그래서 MARS는 외우기가 아니라 *검색을 돕는 쪽*을 목표로 합니다.
-합성 조직에서만 시험했고, 시드는 1개이며, 확인 세트는 여러 번 재사용했습니다.
-검색(R0)과 멈춤 판단(R1) 실험은 만들고 사전 등록까지 했지만 **아직 실행하지 않았습니다**. 자세한 내용은 [docs/RESULTS.md](docs/RESULTS.md)를 보세요.
+### 설계 원칙
 
-## 16GB 소비자 GPU 2장으로 35B MoE 학습하기
+1. **값보다 위치.** 모델은 *어디*를, 문서는 *무엇*을 담당합니다.
+2. **원문 우선.** 가져온 원문은 언제나 모델의 기억보다 우선합니다.
+3. **열어 볼 수 있는 지도.** 지도는 가중치 속에만 있지 않고, 읽고 비교하고 고칠 수 있는 데이터입니다.
+4. **기본은 증분.** 자료는 매일 바뀝니다. 처음부터 다시 학습하지 않고 바뀐 부분만 다시 훑습니다.
+5. **멈출 줄 앎.** 답하기, 더 찾기, "자료에 없음"이 모두 정식 결과입니다.
+6. **로컬·비공개.** 일반 소비자 GPU에서 돌고, 조직 자료가 밖으로 나갈 필요가 없습니다.
+7. **객관 채점 우선.** 모든 주장은 사전 등록되고 검수된, 대부분 정확 일치 방식의 채점기로 잽니다.
 
-| | |
-|---|---|
-| 모델 | Qwen4-35B-A3B(MoE, 활성 약 3B), QLoRA r16 / α32, NF4 전문가 + bf16 dense |
-| 하드웨어 | RTX 5070 Ti 16GB × 2(층 분할, NVLink 없음), RAM 64GB, Windows 11 + WSL2 |
-| 처리량 | 단계당 약 5.3초(mb 8, bs 16) → 2만 문항 × 3에폭에 **5.5–7시간**, 카드당 최대 약 14 GiB |
-| 큰 개선 | transformers 5.24 → 5.27 QSA 인덱서 벡터화(**11.9배**), 전문가 계산 정렬 + grouped GEMM(**2.6배**), KL 닻 캐시(54 → 91 tok/s) |
-| 안전장치 | 가장 긴 배치로 20단계 사전 점검, 15.0 GiB 상한, 15,872 MiB 감시 종료, 에폭별 저장 |
-| GPU 1장일 때 | 전문가를 pinned RAM으로 오프로드: 2.3–2.7배 느리지만 손실 곡선은 같습니다 |
+## 평가: 작은 문제, 정확한 채점기
 
-전체 기록: [docs/EXPERIENCE.md](docs/EXPERIENCE.md) · 하드웨어 안내: [docs/HARDWARE.md](docs/HARDWARE.md)
+Scanning은 좁은 능력을 하나씩 잰 사다리로 평가합니다. 각 단계에 객관적인 채점기가 있어서, 실패하면 원인 하나를 가리킵니다.
+
+| 시험 | 묻는 것 | 채점 |
+|---|---|---|
+| **Where** | 이 정보는 어느 문서(어느 부분)에 있나? | 문서·부분 ID 정확 일치 |
+| **Fresh** | 자료가 바뀐 뒤에도 위치를 맞히나? | 새 버전 기준 ID 정확 일치 |
+| **Fetch** | 모델의 검색이 근거 단락을 찾나? | 정답 단락 Recall@k |
+| **Ground** | 답이 가져온 원문으로 뒷받침되나? | 유형별 값 일치 + 출처 확인 |
+| **Abstain** | 자료에 없을 때 "없다"고 하나? | 결과 라벨 정확 일치 |
+| **Stop** | 너무 이르지도 늦지도 않게 검색을 멈추나? | 근거 상태별 결과 라벨 |
+
+## 지금까지의 결과
+
+**가상 조직 30곳**(한국어 문서 240개, 15곳 학습 + 15곳 대조군)의 합성 벤치마크입니다. 모든 기준은 사전 등록했고,
+구간은 조직 단위 짝지은 부트스트랩 95% 신뢰구간입니다.
+
+| 발견 | 근거 | 상태 |
+|---|---|---|
+| 공부한 모델은 조직에 맞는 **검색어를 더 잘 씀** | 단락 Recall@5 **+5.6점 [+3.6, +7.8]** (기준 +3점) | ✅ 사전 등록 기준 통과 |
+| **사실 값 암기는 불안정** | 공부한 사실 정확 회상 31.4%, 34.8%는 자신 있게 틀림. 공부 안 한 조직은 92.8% 지어냄, 답 보류 0% | ✅ 측정 — *Scanning*의 출발점 |
+| 사실 공부로는 **멈출 때를 배우지 못함** | 성급한 멈춤 +65점, 과제 성공 −27.2점 | ❌ 사전 등록 기준 미달 |
+| 학습을 **같은 품질로 2.4배 빠르게** | Unsloth NVFP4: 1.9초/스텝, 품질 −0.4점 [−2.8, +1.9] | ✅ 기본값 채택 |
+| 공부한 모델을 **빠른 엔진으로 옮겨도 품질 유지** | Hexa/Basalt 팩 −0.8점 [−2.4, +0.8], 16GB GPU 1장에서 약 220 tok/s | ✅ |
+| 숫자 채점기를 **믿을 수 있음** | 채점기 v3, 사람 판정과 136건 중 98.5% 일치 | ✅ 검수 완료 |
+
+**한계.** 가상 조직, 단일 시드, 한국어만입니다. Scanning의 핵심인 *Where*·*Fresh* 시험은 다음 실험이며 아직 결과가 없습니다.
+자세한 내용: [docs/RESULTS.md](docs/RESULTS.md).
+
+## 로드맵
+
+- [x] 자기 학습 파이프라인, 검수된 채점기, 16GB GPU 2장에서 35B 학습
+- [x] 검색 지원(R0) 통과 · 멈춤 판단(R1) 실패와 원인 진단
+- [x] 빠른 학습 경로(Unsloth NVFP4)와 빠른 서비스 경로([Hexa](https://github.com/ailab-kr/hexa)), 재현 가능한 평가를 위한 결정적 디코딩
+- [ ] **Where** — 위치 회상 기준선 대 공부한 모델
+- [ ] **Map** — 모델이 쓰고 사람이 읽는 위치 지도, 사실 대신 지도를 공부
+- [ ] **Fresh** — 문서 수정 뒤 증분 재스캔, 낡음과 갱신 비용 측정
+- [ ] **Abstain / Stop** — "자료에 없음"과 근거 충분 판단을 따로, 작게 학습
+- [ ] 조직 트랙과 함께 개인 기록 트랙(메모, 메일, 파일)
+- [ ] 공개 벤치마크: 버전별 수정과 정확한 위치 라벨을 가진 가상 조직
 
 ## 빠른 시작
 
 ```bash
-git clone https://github.com/ailab-kr/mars.git && cd mars
-source setup/env.sh                 # 경로는 MARS_ROOT / MARS_RUNS / MARS_MODELS 환경 변수로 지정
+git clone https://github.com/ailab-kr/scanning.git && cd scanning
+source setup/env.sh                 # 경로: MARS_ROOT / MARS_RUNS / MARS_MODELS
 python setup/check_env.py           # 버전, 경로, 모델, 디스크 확인
-CUDA_VISIBLE_DEVICES= python tests/run_cpu_tests.py   # CPU 테스트 (GPU 불필요)
+CUDA_VISIBLE_DEVICES= python tests/run_cpu_tests.py   # CPU 스모크 테스트 — GPU 불필요
 ```
 
-학습 요구 사항: 카드당 16GB 이상 NVIDIA GPU(2장 권장), RAM 64GB, CUDA 12.8+/13, Python 3.12+,
-`transformers 5.27`, `causal-conv1d 1.7.0`, `flash-linear-attention 0.6.0`. 정확한 버전은 [setup/](setup/)에 있습니다.
+학습에는 16GB 이상 NVIDIA GPU(2장 권장), RAM 64GB, CUDA 12.8+/13, Python 3.12+가 필요합니다.
+정확한 버전은 [setup/](setup/), 장시간 실행 템플릿은 [runs/](runs/)에 있습니다.
+하드웨어·속도 정리: [docs/HARDWARE.md](docs/HARDWARE.md) · [docs/EXPERIENCE.md](docs/EXPERIENCE.md)
 
-```bash
-# 학습 (GPU 2장, 층 분할)
-mpy q4_lora.py train --dense_bf16 --mb 8 --bs 16 --anchor_cache 32 --no_pad_mask \
-    --preflight 20 --preflight_mb_fallback 4 --save_epochs --data <items.jsonl> --tag <name>
-```
+> 파이썬 패키지와 환경 변수는 아직 예전 이름(`mars/`, `MARS_*`)을 씁니다. 호환성을 지키는 별도 변경에서 바꿉니다.
 
-긴 작업은 [runs/](runs/)의 템플릿(감시, HOLD/DONE 파일)으로 이어서 실행합니다.
-
-## 저장소 구성
+## 저장소 구조
 
 ```
-mars/train/       35B QLoRA 학습기·로더(q4_lora.py), 사전 점검, 단계별 실행기(P6–P8)
-mars/data/        자기학습 문항 생성·검증(사실, 바꿔 말하기, 설명·연결, 갱신·함정)
-mars/eval/        채점기 v2.2, 문서 없이 답하기 평가, R1 멈춤·충분성 세트와 실행기
-mars/retrieval/   R0 검색어·초안 → 근거 찾기(자체 BM25), 기억 지도 실험
-data/synth/       합성 조직 문서 240개 + 생성기(시험 문제·정답은 없음)
-runs/             GPU 작업 템플릿(감시, 사전 점검, HOLD/DONE)
+mars/train/       35B LoRA 학습기 (QLoRA, Unsloth NVFP4), 사전 점검, 단계별 실행
+mars/data/        문서에서 문항 생성·검증
+mars/eval/        채점기 (v2.2 자유 서술, v3 유형별 숫자), 무자료 평가, 멈춤·충분성 실행기
+mars/retrieval/   질문 → 근거 (자체 BM25), 지도 실험
+data/synth/       가상 조직 문서 240개 + 생성기 (시험 문항·정답 없음)
+runs/             GPU 실행 템플릿 (감시, 사전 점검, HOLD/DONE)
 setup/            정확한 환경, env.sh, check_env.py
-tests/            CPU 테스트
-tools/            Basalt 추론 엔진 벤치(서비스용, 준비 완료)
-docs/             상태, 결과, 경험, 교훈, 사전 등록, 전략 문서
+tests/            CPU 스모크 테스트
+docs/             상태, 결과, 교훈, 사전 등록, 전략 문서
 ```
-
-## 로드맵
-
-- [x] P3–P7 자기학습 파이프라인, 채점기 감사, 규모 확대(+5.4p)
-- [x] P8 에폭(3 유지), 같은 학습량 형식 비교(승자 없음)
-- [ ] P8 더하기 융합 F vs 같은 양 대조 F-vol: *학습 중 정지*
-- [ ] **P9 R0**: 공부한 모델이 더 잘 찾는가(사전 등록: 정답 문단 Recall@5 +3p)
-- [ ] **P9 R1**: 600개 상황에서 멈춤·충분성 판단(충분, 일부, 누락, 답 없음, 옛 규정 충돌)
-- [ ] MARS 1주차 판단 학습(α5), 2주차 조직 지도 + 검색 루프를 강한 RAG 기준선과 비교
-- [ ] 실제 문서(승인 후), 연속 학습, 무인 자기학습
-
-다시 시작하는 방법: [docs/STATUS.md](docs/STATUS.md)
 
 ## 연구 원칙
 
-- 모든 실험은 결과를 보기 전에 **사전 등록**하고, 등록한 규칙으로만 판정합니다.
-- **채점기부터 검증합니다.** 틀린 채점기는 없는 결과를 만들어 냅니다(첫 채점기는 사람 라벨 감사 후 교체했습니다).
-- **봉인 평가 자료는** 저장소, 생성기, 외부 서비스 어디에도 들어가지 않습니다.
-- 학습에 쓰는 글은 합성이거나 공개 허가된 것이어야 합니다([docs/DATA.md](docs/DATA.md)).
+- 모든 실험은 **사전 등록**하고, 등록한 규칙으로만 판정합니다.
+- **결과를 믿기 전에 채점기부터 검수합니다.** 첫 채점기는 사람 판정 검수 뒤 교체했습니다.
+- **봉인된 평가 자료는 저장소, 생성기, 외부 서비스 어디에도 들어가지 않습니다.**
+- 학습 텍스트는 모두 합성이거나 공개 허가된 것입니다([docs/DATA.md](docs/DATA.md)).
+- 실패를 포함한 모든 결과를 공개 학습 원장에 기록합니다.
 
 ## 인용
 
 ```bibtex
-@misc{mars2026,
-  title  = {MARS: Memory-Augmented Reasoning and Search for Organisation-Aware RAG},
+@misc{scanning2026,
+  title  = {Scanning: Teaching Language Models Where Information Lives},
   author = {unamedkr and AI Lab (ailab-kr)},
   year   = {2026},
-  url    = {https://github.com/ailab-kr/mars}
+  url    = {https://github.com/ailab-kr/scanning}
 }
 ```
 
 ## 라이선스
 
-코드와 문서는 [Apache License 2.0](LICENSE)으로 공개합니다.
-
-기본 모델 가중치(Qwen4-35B-A3B)는 포함하지 않으며, 해당 모델의 라이선스를 따릅니다.
-`data/synth/`의 합성 문서는 이 프로젝트를 위해 만든 것으로, 실제 조직이 들어 있지 않습니다.
+코드와 문서: [Apache License 2.0](LICENSE). 기본 모델 가중치(Qwen4-35B-A3B)는 포함하지 않으며 해당 라이선스를 따릅니다.
+`data/synth/`의 합성 문서에는 실제 조직이 없습니다.
 
 ## 감사의 말
 
-Qwen4, Hugging Face Transformers, bitsandbytes, flash-linear-attention, causal-conv1d, vLLM, llama.cpp 위에서 만들었습니다.
-이 작업에서 나온 업스트림 수정: [LLVM #246644](https://github.com/llvm/llvm-project/pull/246644), [unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378)
+Qwen4, Hugging Face Transformers, Unsloth, bitsandbytes, flash-linear-attention, causal-conv1d, Basalt 추론 엔진 위에서 만들었습니다.
+이 작업에서 나온 상위 프로젝트 수정: [LLVM #246644](https://github.com/llvm/llvm-project/pull/246644),
+[unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378), [unsloth #23149](https://github.com/unslothai/unsloth/pull/23149).

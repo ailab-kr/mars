@@ -1,155 +1,179 @@
 <div align="center">
 
-# MARS
+# Scanning
 
-### Memory-Augmented Reasoning & Search
+### Teach a language model *where* information lives, not just what it says.
 
-**A local LLM that studies an organisation's documents — then searches smarter, knows when the evidence is enough, and answers with citations.**
+**Scan → Map → Fetch** — a local model keeps skimming your documents, records and company knowledge,
+maintains its own map of what is where, and answers by fetching the source.
 
-[한국어](README.ko.md) · [Status](docs/STATUS.md) · [Results](docs/RESULTS.md) · [Experience log](docs/EXPERIENCE.md) · [Lessons](docs/LESSONS.md)
+[한국어](README.ko.md) · [Status](docs/STATUS.md) · [Results](docs/RESULTS.md) · [Pre-registrations](docs/PREREGISTRATIONS.md) · [Lessons](docs/LESSONS.md) · [Inference engine: Hexa](https://github.com/ailab-kr/hexa)
 
-![status](https://img.shields.io/badge/status-paused%20(2026--12--12)-orange)
+![stage](https://img.shields.io/badge/stage-research%20preview-8A2BE2)
 ![model](https://img.shields.io/badge/base-Qwen4--35B--A3B-blue)
-![hardware](https://img.shields.io/badge/hardware-2×%20RTX%205070%20Ti%2016GB-76B900)
+![hardware](https://img.shields.io/badge/runs%20on-2×%2016GB%20consumer%20GPUs-76B900)
 ![license](https://img.shields.io/badge/license-Apache--2.0-lightgrey)
 
 </div>
 
 ---
 
-## Why MARS?
+## The idea in one paragraph
 
-Retrieval-augmented generation (RAG) is unavoidable in practice: values change, documents get revised, and answers must be traceable.
-But a plain RAG pipeline is *naive* about the organisation it serves — it does not know the vocabulary, where things live, or when it has found enough.
+A good colleague does not memorise every number in every document. They know **which document, which section, which team, and which
+version** holds the answer — and they go and look. *Scanning* (named after the reading skill: skimming a text to locate the information
+you need) is a learning method that gives a language model the same habit. The model continuously scans a changing body of material,
+keeps a **self-organised, inspectable map** of where things are, and at question time uses that map to fetch the source and answer
+with citations — or to say plainly that the material does not contain the answer.
 
-MARS explores **"advanced RAG + α"**: the model first *studies* an organisation's documents with self-generated, self-verified training data (QLoRA),
-and that internal knowledge is then used to make retrieval better — not to replace it.
+## Why not just RAG, long context, or fine-tuning?
 
-| Component | What the studied model contributes |
-|---|---|
-| **α1 Organisation map** | Knows which document holds what, the internal vocabulary, the structure |
-| **α2 Memory-guided queries** | Rewrites vague questions into the organisation's own terms |
-| **α3 Draft + verify** | Drafts from memory, then checks against retrieved text (retrieved text always wins) |
-| **α4 Evidence selection** | Picks the passages that actually support the answer |
-| **α5 Stop & confidence** | Decides: answer / search more / not in the documents — and how sure it is |
+| Approach | What the model knows | Weakness |
+|---|---|---|
+| Plain RAG | Nothing about your organisation; it searches blind | Vague questions miss; internal names and jargon are unknown; no sense of "enough evidence" |
+| Long context | Whatever fits in the window this time | Cost grows with every question; does not scale to years of records |
+| Fine-tuning on facts | Fact values, frozen at training time | Values go stale; recall is unreliable; the model confidently invents |
+| **Scanning** | **Where things are** — documents, sections, owners, as-of dates, internal vocabulary | The map must be kept fresh — which is exactly what the method is about |
+
+Locations change far more slowly than values, are cheap to verify (open the document and check), and a wrong location is
+recoverable while a wrong value is silently wrong. **The source of truth always stays outside the model.**
+
+## How it works
 
 ```mermaid
 flowchart LR
-    D[Org documents] --> S[Self-study<br/>generate · verify · QLoRA]
-    S --> M[(Studied model<br/>map · vocabulary)]
-    Q[Question] --> M
-    M -->|better queries| R[Retriever<br/>BM25 / dense]
-    R --> E[Evidence]
-    E --> J{Judge<br/>enough?}
-    J -->|search more| M
-    J -->|not found| N[“Not in the documents”]
-    J -->|answer| A[Answer + citations]
+    subgraph Scan["① Scan — continuous"]
+      S1[New / changed / removed<br/>documents & records]
+    end
+    subgraph Map["② Map — self-organised"]
+      M1[(Location map<br/>doc · section · owner · as-of · aliases)]
+      M2[Model studies the map<br/>short idle-time updates]
+    end
+    subgraph Fetch["③ Fetch — at question time"]
+      F1[Question] --> F2[Model: where should I look?]
+      F2 --> F3[Retrieve source passages]
+      F3 --> F4{Enough evidence?}
+      F4 -->|yes| F5[Answer + citations]
+      F4 -->|no| F2
+      F4 -->|not in the material| F6["Not found — say so"]
+    end
+    S1 --> M1 --> M2 --> F2
 ```
 
-## What we have learned so far
-
-All numbers are on **30 fictional organisations** (240 synthetic Korean documents; 15 studied, 15 held-out controls), graded by an audited
-automatic grader (v2.2, 92.9 % agreement with 420 human labels). Pre-registered criteria, organisation-pair confidence intervals.
-
-| Finding | Evidence | Confidence |
+| Stage | What happens | Output |
 |---|---|---|
-| Self-study **does store facts** in the model | Closed-book accuracy on studied orgs 4.1 % → **17.7 %**; held-out orgs unchanged (3.8 → 3.5 %) | confirmed |
-| **More data and coverage help** | P7 (19,912 items, 3 epochs) vs previous best: **+5.4 pp [2.3, 8.5]** — passed its pre-registered bar | confirmed |
-| Accuracy is **not saturated at 3 epochs**; drift comes in the last epoch | 7.4 → 13.8 → 17.7 %; out-of-domain drift concentrated in epoch 3 (+1.1 % total) | confirmed |
-| **Swapping formats at equal budget does not help** | 4 independent screens (paraphrase, explain/link, both…) — all ≤ 0 | confirmed |
-| **"Why" understanding barely moves** | why-type questions +0.7 pp | confirmed |
-| Self-generated items: **values are right, reasons are often invented** | 260-item audit: 0 value errors; strict accuracy of reasons 32–70 % | audited sample |
+| **Scan** | Detects additions, edits and deletions across documents, notes, records and systems; only the delta is processed | Change set |
+| **Map** | The model writes and maintains a location map: what each document covers, where inside it, who owns it, as of when, and what people call it. The map is a readable artefact — humans can inspect and correct it | Versioned map + a lightweight adapter that has studied it |
+| **Fetch** | The model turns a question into "where to look", retrieves the source, checks sufficiency, and answers with citations — or abstains | Grounded answer |
 
-**Honest limits.** Absolute closed-book accuracy is low (17.7 %) — which is exactly why MARS targets *retrieval support* rather than
-memorisation. Synthetic organisations only; one seed; the confirmation set was re-used. The retrieval (R0) and stop-judgment (R1)
-experiments are built and pre-registered but **have not been run yet**. Details: [docs/RESULTS.md](docs/RESULTS.md).
+### Design principles
 
-## Training a 35B MoE on two 16 GB consumer GPUs
+1. **Locations over values.** The model learns *where*, the documents supply *what*.
+2. **Source wins.** Retrieved text always overrides the model's memory.
+3. **Inspectable map.** The map is data you can read, diff and fix — not only weights.
+4. **Incremental by default.** Material changes daily; the method re-scans deltas instead of retraining from scratch.
+5. **Knows when to stop.** Answering, searching further and saying "not in the material" are first-class outcomes.
+6. **Local and private.** Runs on consumer GPUs; organisational data never has to leave the machine.
+7. **Objective grading first.** Every claim is measured by a pre-registered, audited, mostly exact-match grader.
 
-| | |
-|---|---|
-| Model | Qwen4-35B-A3B (MoE, ~3B active), QLoRA r16 / α32, NF4 experts + bf16 dense |
-| Hardware | 2× RTX 5070 Ti 16 GB (layer split, no NVLink), 64 GB RAM, Windows 11 + WSL2 |
-| Throughput | ~5.3 s/step (mb 8, bs 16) → 20k items × 3 epochs in **5.5–7 h**, peak ~14 GiB per card |
-| Biggest wins | transformers 5.24 → 5.27 vectorised QSA indexer (**11.9×**), sorted grouped-GEMM experts (**2.6×**), cached KL anchor (54 → 91 tok/s) |
-| Safety | 20-step preflight on the longest batch, 15.0 GiB cap, 15,872 MiB watchdog, per-epoch checkpoints |
-| One GPU? | Experts offloaded to pinned RAM: 2.3–2.7× slower, identical loss curve |
+## Evaluation: small problems, exact graders
 
-Full write-up: [docs/EXPERIENCE.md](docs/EXPERIENCE.md) · hardware guide: [docs/HARDWARE.md](docs/HARDWARE.md).
+Scanning is evaluated as a ladder of narrow abilities, each with an objective grader, so that a failure points to a single cause.
+
+| Test | Question asked | Grading |
+|---|---|---|
+| **Where** | Which document (and section) holds this? | Exact document / section ID |
+| **Fresh** | After the material changed, is the location still right? | Exact ID against the new version |
+| **Fetch** | Does the model's search find the supporting passage? | Recall@k on gold passages |
+| **Ground** | Is the answer supported by the fetched source? | Typed value match + citation check |
+| **Abstain** | Does it say "not in the material" when that is true? | Exact outcome label |
+| **Stop** | Does it stop searching at the right time — not too early, not too late? | Outcome label per evidence state |
+
+## Results so far
+
+Synthetic benchmark of **30 fictional organisations** (240 Korean documents; 15 studied, 15 held-out controls). All criteria were
+pre-registered; intervals are organisation-paired bootstrap 95 % CIs.
+
+| Finding | Evidence | Status |
+|---|---|---|
+| A studied model **writes better search queries** for its organisation | Passage Recall@5 **+5.6 pp [+3.6, +7.8]** over the same model unstudied (bar: +3 pp) | ✅ pre-registered success |
+| Memorising **fact values is unreliable** | Strict recall on studied facts 31.4 %; 34.8 % confidently wrong. On unstudied orgs 92.8 % invented, 0 % abstentions | ✅ measured — motivates *Scanning* |
+| Fact-studying **does not teach when to stop** | Premature-stop rate +65 pp, task success −27.2 pp vs. baseline | ❌ pre-registered criterion not met |
+| Training can be **2.4× faster at equal quality** | Unsloth NVFP4 path: 1.9 s/step; quality −0.4 pp [−2.8, +1.9] vs. QLoRA | ✅ adopted as default |
+| Studied model **transfers to a fast engine** without loss | Hexa/Basalt pack: −0.8 pp [−2.4, +0.8]; ~220 tok/s on one 16 GB GPU | ✅ |
+| Our numeric grader is **trustworthy** | Grader v3 agrees with human labels on 98.5 % of 136 rows | ✅ audited |
+
+**Honest limits.** Synthetic organisations only, single seed, Korean only. The *Where* / *Fresh* tests — the core of Scanning — are the
+next experiments and have no results yet. Full details: [docs/RESULTS.md](docs/RESULTS.md).
+
+## Roadmap
+
+- [x] Self-study pipeline, audited graders, 35B training on 2× 16 GB GPUs
+- [x] Retrieval support (R0) — passed · Stop judgment (R1) — failed, diagnosed
+- [x] Fast training path (Unsloth NVFP4) and fast serving path ([Hexa](https://github.com/ailab-kr/hexa)), with deterministic decoding for reproducible evals
+- [ ] **Where** — location recall baseline vs. studied model
+- [ ] **Map** — model-written, human-readable location map; study the map instead of the facts
+- [ ] **Fresh** — incremental re-scan after document edits; measure staleness and update cost
+- [ ] **Abstain / Stop** — train "not in the material" and sufficiency as separate, small targets
+- [ ] Personal-records track (notes, mail, files) alongside the organisation track
+- [ ] Public benchmark release: synthetic organisations with versioned edits and exact location labels
 
 ## Quick start
 
 ```bash
-git clone https://github.com/ailab-kr/mars.git && cd mars
-source setup/env.sh                 # paths via MARS_ROOT / MARS_RUNS / MARS_MODELS (defaults work on the original box)
+git clone https://github.com/ailab-kr/scanning.git && cd scanning
+source setup/env.sh                 # paths via MARS_ROOT / MARS_RUNS / MARS_MODELS
 python setup/check_env.py           # versions, paths, models, disk
 CUDA_VISIBLE_DEVICES= python tests/run_cpu_tests.py   # CPU smoke tests — no GPU needed
 ```
 
-Requirements for training: NVIDIA GPU(s) with ≥ 16 GB each (2 recommended), 64 GB RAM, CUDA 12.8+/13, Python 3.12+,
-`transformers 5.27`, `causal-conv1d 1.7.0`, `flash-linear-attention 0.6.0` — exact pins in [setup/](setup/).
+Training needs NVIDIA GPU(s) with ≥ 16 GB each (2 recommended), 64 GB RAM, CUDA 12.8+/13 and Python 3.12+.
+Exact pins are in [setup/](setup/); long runs use the watchdog / HOLD / DONE templates in [runs/](runs/).
+Hardware and speed notes: [docs/HARDWARE.md](docs/HARDWARE.md) · [docs/EXPERIENCE.md](docs/EXPERIENCE.md).
 
-```bash
-# train (two GPUs, layer split)
-mpy q4_lora.py train --dense_bf16 --mb 8 --bs 16 --anchor_cache 32 --no_pad_mask \
-    --preflight 20 --preflight_mb_fallback 4 --save_epochs --data <items.jsonl> --tag <name>
-```
-
-Long runs are chained with watchdog/HOLD/DONE templates in [runs/](runs/).
+> The Python package and environment variables still use the project's former name (`mars/`, `MARS_*`); they will be renamed in a
+> separate, compatibility-preserving change.
 
 ## Repository layout
 
 ```
-mars/train/       35B QLoRA trainer & loader (q4_lora.py), preflight, stage drivers (P6–P8)
-mars/data/        self-study item generation & verification (facts, paraphrase, explain/link, update/trap)
-mars/eval/        grader v2.2, closed-book eval, R1 stop/sufficiency set + runner
-mars/retrieval/   R0 query/draft → evidence (custom BM25), memory-map experiments
+mars/train/       35B LoRA trainers (QLoRA, Unsloth NVFP4), preflight, stage drivers
+mars/data/        item generation & verification from documents
+mars/eval/        graders (v2.2 free text, v3 typed numeric), closed-book, stop/sufficiency runners
+mars/retrieval/   query → evidence (custom BM25), map experiments
 data/synth/       240 synthetic organisation documents + generator (no test questions or answers)
 runs/             GPU chain templates (watchdog, preflight, HOLD/DONE)
 setup/            exact environment, env.sh, check_env.py
 tests/            CPU smoke tests
-tools/            Basalt inference-engine benchmark (service-side, prepared)
-docs/             status, results, experience, lessons, pre-registrations, strategy (mostly Korean)
+docs/             status, results, lessons, pre-registrations, strategy (mostly Korean)
 ```
-
-## Roadmap
-
-- [x] P3–P7 Self-study pipeline, grader audit, scale-up (+5.4 pp)
-- [x] P8 Epochs (keep 3), same-budget formats (no winner)
-- [ ] P8 Additive fusion F vs volume control F-vol — *stopped mid-training*
-- [ ] **P9 R0** — does a studied model retrieve better? (pre-registered: passage Recall@5 +3 pp)
-- [ ] **P9 R1** — stop/sufficiency judgment on 600 situations (sufficient · partial · missed · unanswerable · stale conflict)
-- [ ] MARS week 1 — train the judgment (α5); week 2 — organisation map + search loop vs. a strong RAG baseline
-- [ ] Real documents (with approval), continual study, unattended self-study
-
-Restart guide: [docs/STATUS.md](docs/STATUS.md).
 
 ## Research principles
 
-- **Pre-register** every experiment before seeing results; decide only by the registered rule.
-- **Audit the grader first** — a wrong scorer silently invents results (our first grader was replaced after a human-label audit).
-- **Sealed evaluation data never enters the repo**, the generator, or any external service.
-- Every training text must be synthetic or cleared for release (see [docs/DATA.md](docs/DATA.md)).
+- **Pre-register** every experiment; decide only by the registered rule.
+- **Audit the grader before trusting a result** — our first grader was replaced after a human-label audit.
+- **Sealed evaluation data never enters the repo**, the generators, or any external service.
+- Every training text must be synthetic or cleared for release ([docs/DATA.md](docs/DATA.md)).
+- Every result, including failures, is recorded in a public training ledger.
 
 ## Citation
 
 ```bibtex
-@misc{mars2026,
-  title  = {MARS: Memory-Augmented Reasoning and Search for Organisation-Aware RAG},
+@misc{scanning2026,
+  title  = {Scanning: Teaching Language Models Where Information Lives},
   author = {unamedkr and AI Lab (ailab-kr)},
   year   = {2026},
-  url    = {https://github.com/ailab-kr/mars}
+  url    = {https://github.com/ailab-kr/scanning}
 }
 ```
 
 ## License
 
-Code and documentation are released under the [Apache License 2.0](LICENSE).
-
-Base model weights (Qwen4-35B-A3B) are not included and are subject to their own license.
-The synthetic corpus in `data/synth/` was generated for this project and contains no real organisations.
+Code and documentation: [Apache License 2.0](LICENSE). Base model weights (Qwen4-35B-A3B) are not included and follow their own license.
+The synthetic corpus in `data/synth/` contains no real organisations.
 
 ## Acknowledgements
 
-Built on Qwen4, Hugging Face Transformers, bitsandbytes, flash-linear-attention, causal-conv1d, vLLM and llama.cpp.
-Upstream fixes from this work: [LLVM #246644](https://github.com/llvm/llvm-project/pull/246644), [unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378).
+Built on Qwen4, Hugging Face Transformers, Unsloth, bitsandbytes, flash-linear-attention, causal-conv1d and the Basalt inference engine.
+Upstream fixes from this work: [LLVM #246644](https://github.com/llvm/llvm-project/pull/246644),
+[unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378), [unsloth #23149](https://github.com/unslothai/unsloth/pull/23149).
